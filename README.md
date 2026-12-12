@@ -119,6 +119,7 @@ See `ENV_SETUP.md` for detailed environment configuration.
 - [@Dexaroz](https://github.com/Dexaroz)
 - [@SergioAcostaTer](https://github.com/SergioAcostaTer)
 - [@gorkaftv1](https://github.com/gorkaftv1)
+- [@wailbenelhassane](https://github.com/wailbenelhassane)
 
 ---
 
