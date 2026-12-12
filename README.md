@@ -114,6 +114,12 @@ make frontend  # Vite dev server
 
 See `ENV_SETUP.md` for detailed environment configuration.
 
+## 👥 Team
+
+- [@Dexaroz](https://github.com/Dexaroz)
+- [@SergioAcostaTer](https://github.com/SergioAcostaTer)
+- [@gorkaftv1](https://github.com/gorkaftv1)
+
 ---
 
 <div align="center">
