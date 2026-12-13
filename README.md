@@ -1,13 +1,6 @@
 <div align="center">
 
-<pre>
-  ██╗   ██╗ ██████╗ ██╗  ██╗██╗  ██╗   ██╗
-  ██║   ██║██╔═══██╗╚██╗██╔╝██║  ╚██╗ ██╔╝
- ██║   ██║██║   ██║ ╚███╔╝ ██║   ╚████╔╝
-╚██╗ ██╔╝██║   ██║ ██╔██╗ ██║    ╚██╔╝
- ╚████╔╝ ╚██████╔╝██╔╝ ██╗███████╗██║
-  ╚═══╝   ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═╝
-</pre>
+<img src="assets/png/banner.png" alt="Voxly — AI-powered presentation coach" width="100%">
 
 **AI-powered platform to practice and improve your presentation skills**
 
